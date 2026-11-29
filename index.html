@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветклиника — Запись к врачу</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ветклиника «Лапки»</h1>
+        <p>Запись питомца на приём к врачу</p>
+    </header>
+
+    <main>
+        <form id="form">
+            <label for="petName">Имя питомца</label>
+            <input type="text" id="petName" placeholder="Например: Барсик">
+            <p class="error" id="petNameError"></p>
+
+            <label for="petAge">Возраст питомца (лет)</label>
+            <input type="number" id="petAge" placeholder="Например: 3">
+            <p class="error" id="petAgeError"></p>
+
+            <label for="ownerName">Имя владельца</label>
+            <input type="text" id="ownerName" placeholder="Например: Анна">
+            <p class="error" id="ownerNameError"></p>
+
+            <label for="petType">Тип питомца</label>
+            <select id="petType">
+                <option value="">Выберите тип</option>
+                <option value="Кошка">Кошка</option>
+                <option value="Собака">Собака</option>
+                <option value="Грызун">Грызун</option>
+                <option value="Птица">Птица</option>
+                <option value="Другое">Другое</option>
+            </select>
+            <p class="error" id="petTypeError"></p>
+
+            <label for="disease">Описание болезни</label>
+            <textarea id="disease" rows="4" placeholder="Что беспокоит питомца?"></textarea>
+            <p class="error" id="diseaseError"></p>
+
+            <label for="phone">Номер телефона</label>
+            <input type="text" id="phone" placeholder="+79991234567">
+            <p class="error" id="phoneError"></p>
+
+            <button type="submit">Отправить заявку</button>
+            <p class="success" id="successMsg"></p>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
